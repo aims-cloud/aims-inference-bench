@@ -1,0 +1,13 @@
+__pycache__/
+.env
+*.jsonl
+*.log
+.DS_Store
+models/
+*.onnx
+*.enf
+*.engine
+*.plan
+*.calib
+gpu_perf_b*.json
+npu_perf_b*.json
